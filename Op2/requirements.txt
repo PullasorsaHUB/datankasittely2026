@@ -1,0 +1,7 @@
+requests>=2.32
+pandas>=2.2
+plotly>=6.0
+dash>=3.0
+dagster>=1.13
+dagster-webserver>=1.13
+pytest>=8.0
